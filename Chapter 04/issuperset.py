@@ -1,0 +1,3 @@
+A = {1,4,5}
+B= {1,2,3,4,5,56}
+print(B.issuperset(A))
